@@ -1,6 +1,6 @@
 # Hi, I'm Nikhil 👋
 
-**I turn customer problems and feedback into production-grade prototypes that real users can test, then iterate on what they tell me, all in days.**
+**I turn customer problems and feedback into real, deployed prototypes that users can be invited to test, with data, logs and privacy built in, then iterate on what they show me, all in days.**
 
 I optimise for **time to learning, not time to build**. The question is never "how fast can we ship this?" but "how fast can we find out whether it's worth shipping?"
 
@@ -9,8 +9,13 @@ I'm a product manager in Oslo with 14 years in product leadership and management
 **How I work: problem → prototype → users → iterate, in days**
 
 1. **Start from the customer.** A problem, a complaint, a piece of feedback: who is stuck, where in their work, and what it costs them.
-2. **Build something real, not a mock-up.** Real data, real behaviour, a share link. A clickable design can't show what users do on their own, how good the AI's output really is, or what breaks.
-3. **Put it in front of users.** They use it without me watching; usage data and their feedback show what works.
+2. **Deploy a real prototype, not a mock-up.** By "prototype" I don't mean a Figma file or a clickable demo. I mean a working product, deployed on a real URL, that I can invite users into. It comes with:
+   - **invite links and consent**, so testers join in a minute and know what's collected;
+   - **usage data and logs** of what people actually did, plus a short feedback question at the right moment;
+   - **privacy built in**: pseudonymous IDs, no more data than the question needs, and automatic deletion.
+
+   A design can't show what users do on their own, how good the AI's output really is, or what breaks. A deployed prototype can.
+3. **Invite users and watch the data.** They use it on their own, with their own material and no one watching. The logs and their feedback show what works.
 4. **Iterate on the evidence.** Change it, measure again with evals and usage data, or stop. A dropped idea after three days is a win, not a waste.
 
 ---
