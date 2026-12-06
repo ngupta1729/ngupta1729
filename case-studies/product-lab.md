@@ -53,7 +53,7 @@ A working prototype shows what a design can't:
 | [Drop the Pin](drop-the-pin.md) | A richer image question, with a heatmap, and no AI |
 | [Accessibility checker](a11y-checker.md) | Can authors fix accessibility while they write? |
 | [AI refinement](ai-refinement.md) | Can authors edit with plain words and stay in control? |
-| Immersive Scenario ([demo](../media/immersive-scenario.mp4)) | 360° scenes where learners notice, decide and act; build with AI or by hand |
+| [Immersive Scenario](immersive-scenario.md) | 360° scenes where learners notice, decide and act; build with AI or by hand |
 
 ## Results
 
