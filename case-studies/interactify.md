@@ -4,7 +4,7 @@
 >
 > I started with the riskiest assumption, *"can an AI-authored package actually play?"*, and shipped a one-content-type MVP in 4 days. I then expanded it in 8 steps over 12 weeks, each one driven by what the previous step showed. It now has 10 activity types including AI Role Play, runs in ChatGPT and Claude, and has been used by real educators with no marketing.
 
-**Try it:** [project2608b.vercel.app](https://project2608b.vercel.app) · **MCP endpoint:** `https://project2608b.vercel.app/api/mcp` · **Code:** private · **Status:** public beta, free, no sign-up
+**Try it:** [Interactify Beta in ChatGPT](https://chatgpt.com/plugins/interactify-beta) · **MCP endpoint:** `https://project2608b.vercel.app/api/mcp` · **Code:** private · **Status:** public beta, free, no sign-up
 
 [![Interactify Role Play in ChatGPT](../media/role-play.jpg)](../media/role-play.mp4)
 
@@ -24,7 +24,7 @@ No account, no API key, free. Up to 30 activities per hour per user.
 
 ### ChatGPT (full experience, with inline cards)
 
-1. In ChatGPT, open **Apps** and search for **Interactify Beta**, then **Connect**.
+1. Open **[Interactify Beta in ChatGPT](https://chatgpt.com/plugins/interactify-beta)** (or search for it under **Apps**), then **Connect**.
 2. In a new chat, open the **+** menu, choose Interactify, and ask in your own words, e.g. *"Make a 5-question quiz from these notes for Year 9: …"*
 3. Refine it: *"make question 3 harder"*, *"translate it to Spanish"*. Then **Download** as H5P or SCORM.
 
@@ -214,7 +214,9 @@ flowchart TB
 
 ## Linked artifacts
 
-- **Live app and docs:** [project2608b.vercel.app](https://project2608b.vercel.app) · [Support](https://project2608b.vercel.app/support) · [Privacy](https://project2608b.vercel.app/privacy) · [Terms](https://project2608b.vercel.app/terms)
+- **Interactify Beta in ChatGPT:** [chatgpt.com/plugins/interactify-beta](https://chatgpt.com/plugins/interactify-beta)
+- **Launch post:** [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520858118491402240/)
+- **Docs:** [Support](https://project2608b.vercel.app/support) · [Privacy](https://project2608b.vercel.app/privacy) · [Terms](https://project2608b.vercel.app/terms)
 - **Demo video:** [Role Play in ChatGPT, 60 s](../media/role-play.mp4)
 - **Write-up:** [H5P Role Play: putting learning into practice through conversation](https://aiportal.substack.com/p/h5p-role-play-putting-learning-into) (Substack)
 - **Related case studies:** [Role Play](role-play.md) · [Product Lab](product-lab.md), where Role Play was first prototyped
