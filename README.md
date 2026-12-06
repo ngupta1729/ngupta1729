@@ -28,7 +28,7 @@ I'm a product manager in Oslo with 14 years in product leadership and management
 <a href="https://github.com/ngupta1729/ai-product-portfolio/blob/main/media/drop-the-pin.mp4"><img src="https://github.com/ngupta1729/ai-product-portfolio/raw/main/media/drop-the-pin.jpg" width="32%" alt="Drop the Pin demo"></a>
 </p>
 
-Every project has a one-page case study in **[ai-product-portfolio](https://github.com/ngupta1729/ai-product-portfolio)**: problem, why AI (or not), strategy, technical choices, evals and what's next.
+Click a project to read its one-page case study: the problem, why AI (or not), strategy, technical choices, evals and what's next.
 
 | Project | What it does | What it shows | Demo |
 |---|---|---|---|
