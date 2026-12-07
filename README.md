@@ -48,7 +48,7 @@ Click a project to read its one-page case study: the problem, why AI (or not), s
 - **AI product strategy**: build vs buy, moats, sequencing
 - **Technical judgment**: models, tools, MCP, agents, structured outputs
 - **Evals and execution**: golden sets, launch gates, human review
-- **Communicating decisions**
+- **Communicating decisions**: lead with the decision and the trade-off, and show a demo
 
 ## 🛠️ Tools I use every day
 
