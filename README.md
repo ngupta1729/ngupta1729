@@ -44,13 +44,11 @@ Click a project to read its one-page case study: the problem, why AI (or not), s
 
 ## 🧭 What I bring as an AI product manager
 
-| Skill | Where you can see it |
-|---|---|
-| **AI product sense**: where AI adds value, and where it doesn't | Drop the Pin and the accessibility checker use no AI on purpose; Role Play exists because practice, not reading, is the gap |
-| **AI product strategy**: build vs buy, moats, sequencing | Interactify goes where users already are (ChatGPT) instead of building another app |
-| **Technical judgment**: models, tools, MCP, agents, structured outputs | Interactify (MCP, no backend model), Immersive Scenario (compact AI drafts, automatic checks), Investigation Agent (evidence graph) |
-| **Evals and execution**: golden sets, launch gates, human review | Investigation Agent (claim ledgers locked before runs), Role Play (pre-release checks, teacher override) |
-| **Communicating decisions** | Each case study opens with the decision and the trade-off, and every project ships with a demo and a write-up |
+- **AI product sense**: where AI adds value, and where it doesn't
+- **AI product strategy**: build vs buy, moats, sequencing
+- **Technical judgment**: models, tools, MCP, agents, structured outputs
+- **Evals and execution**: golden sets, launch gates, human review
+- **Communicating decisions**
 
 ## 🛠️ Tools I use every day
 
